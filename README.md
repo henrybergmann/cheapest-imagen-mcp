@@ -1,5 +1,7 @@
 # cheapest-imagen-mcp
 
+[![Cheapest Imagen MCP MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/henrybergmann/cheapest-imagen-mcp/badges/score.svg)](https://glama.ai/mcp/servers/henrybergmann/cheapest-imagen-mcp)
+
 A zero-dependency Model Context Protocol (MCP) server for **[Cheapest Imagen](https://cheapestimagen.com)** — generate and edit AI images with **GPT Image 2 / 2.5 / 2.6** and **Nano Banana 2 / 2.1 / Pro** directly from Claude Desktop, Cursor, Windsurf, Cline, Cherry Studio, or any MCP client, starting from **$0.008 per image**.
 
 - **Zero dependencies** — pure Node.js (18.17+) over stdio.
