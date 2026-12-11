@@ -1,0 +1,37 @@
+{
+  "name": "cheapest-imagen-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Cheapest Imagen — generate and edit images with GPT Image 2 / 2.5 / 2.6 and Nano Banana 2 / Pro from $0.008/image in Claude Desktop, Cursor, Windsurf and Cherry Studio.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "cheapest-imagen-mcp": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "scripts": {
+    "start": "node ./index.mjs",
+    "test": "node --test ./index.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-image-generation",
+    "gpt-image-2",
+    "gpt-image-2.6",
+    "nano-banana",
+    "nano-banana-pro",
+    "openai-images",
+    "cheapest-imagen"
+  ],
+  "homepage": "https://cheapestimagen.com",
+  "bugs": {
+    "url": "https://cheapestimagen.com/help"
+  }
+}
