@@ -27,8 +27,7 @@ A zero-dependency Model Context Protocol (MCP) server for **[Cheapest Imagen](ht
 {
   "mcpServers": {
     "cheapest-imagen": {
-      "command": "npx",
-      "args": ["-y", "cheapest-imagen-mcp"],
+      "command": "n"args": ["-y", "github:henrybergmann/cheapest-imagen-mcp"],
       "env": {
         "CHEAPEST_IMAGEN_API_KEY": "sk-cheap-YOUR_KEY"
       }
